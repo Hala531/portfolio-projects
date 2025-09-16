@@ -1,7 +1,8 @@
 
 # Halima Labhalla - Data Portfolio
 
-Welcome to my data portfolio! This repository contains a curated selection of projects showcasing my skills in SQL, Python, Power BI,  data cleaning, analysis, and visualization. Each project demonstrates my ability to handle real-world data, solve business problems, and deliver actionable insights.
+
+Welcome to my data portfolio! This repository contains a curated selection of projects showcasing my skills in SQL, Python, Power BI,  data cleaning, analysis, and visualization. Each project demonstrates my ability to handle real-world data, solve business problems, and deliver actionable insights.   
 
 ---
 
